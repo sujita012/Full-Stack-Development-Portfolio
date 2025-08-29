@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Full Stack Development — Complete Web Solutions</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body{
+      font-family:Arial, sans-serif; 
+      background:linear-gradient(135deg,#667eea,#764ba2);
+       color:#333
+      }
+
+    .wrap{
+      background:#fff; 
+      border-radius:15px; 
+      box-shadow:0 10px 30px rgba(0,0,0,.1); 
+      margin:20px auto; 
+      overflow:hidden
+    }
+
+    .header{
+      background:linear-gradient(45deg,#2c3e50,#34495e);
+       color:#fff; text-align:center; 
+       padding:40px 20px
+      }
+
+    .content{
+      padding:28px 24px
+    }
+
+    .demo{
+      border:2px dashed #667eea;
+       background:#f8faff;
+       padding:16px;
+       border-radius:12px
+      }
+
+    pre{
+      background:#0f172a; 
+      color:#e2e8f0; 
+      border-radius:10px; 
+      padding:14px; 
+      overflow:auto
+    }
+
+    .btn-home{
+      background:linear-gradient(45deg,#667eea,#764ba2);
+       border:none; 
+       color:#fff; 
+       padding:10px 20px; 
+       border-radius:24px
+      }
+
+    .nav-mini a{ 
+      text-decoration:none;
+       margin-right:12px;
+      }
+
+    code{
+      white-space:pre-wrap
+    }
+
+    .layer{
+      padding:15px; 
+      margin:8px 0; 
+      border-radius:8px; 
+      text-align:center; 
+      color:#fff; 
+      font-weight:bold}
+
+    .frontend{
+      background:linear-gradient(135deg,#3498db,#2980b9)
+    }
+
+    .backend{
+      background:linear-gradient(135deg,#2ecc71,#27ae60)
+    }
+
+    .database{
+      background:linear-gradient(135deg,#f39c12,#e67e22)
+    }
+
+    .stack-item{
+      background:#f8f9fa; 
+      border:1px solid #dee2e6;
+       padding:12px; margin:5px;
+        border-radius:6px; 
+        text-align:center;
+         min-width:120px; 
+         display:inline-block
+        }
+
+    .flow-step{
+      background:#ecf0f1;
+       border-left:4px solid #3498db; 
+       padding:12px;
+        margin:8px 0;
+         border-radius:0 6px 6px 0
+        }
+    .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+  </style>
+</head>
+<body>
+<div class="container wrap">
+  <div class="header">
+    <div class="nav-mini mb-2">
+      <a href="index.html" class="text-white-50">Home</a> ·
+      <a href="fullstack.html" class="text-white">Full Stack</a> ·
+      <a href="html.html" class="text-white-50">HTML</a> ·
+      <a href="css.html" class="text-white-50">CSS</a> ·
+      <a href="bootstrap.html" class="text-white-50">Bootstrap</a> ·
+      <a href="javascript.html" class="text-white-50">JavaScript</a>
+    </div>
+    <h1>Full Stack Development</h1>
+    <p class="mb-0">Complete web application development from frontend to backend.</p>
+  </div>
+
+  <div class="content">
+    <h3>Definition</h3>
+    <p><strong>Full Stack Development</strong> refers to the practice of working on both client-side (frontend) and server-side (backend) portions of web applications. A full stack developer understands and can work with databases, servers, systems engineering, and clients.</p>
+
+    <h3>The Three Layers</h3>
+    <div class="layer frontend">Frontend (Client-Side) — User Interface & Experience</div>
+    <div class="layer backend">Backend (Server-Side) — Business Logic & APIs</div>
+    <div class="layer database">Database (Data Layer) — Information Storage & Management</div>
+
+    <h3>Popular Technology Stacks</h3>
+    <div class="row">
+      <div class="col-md-3">
+        <div class="stack-item">
+          <strong>MEAN</strong><br>
+          <small>MongoDB<br>Express<br>Angular<br>Node.js</small>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stack-item">
+          <strong>MERN</strong><br>
+          <small>MongoDB<br>Express<br>React<br>Node.js</small>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stack-item">
+          <strong>LAMP</strong><br>
+          <small>Linux<br>Apache<br>MySQL<br>PHP</small>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="stack-item">
+          <strong>Django</strong><br>
+          <small>Python<br>Django<br>PostgreSQL<br>JavaScript</small>
+        </div>
+      </div>
+    </div>
+
+    <h3>Development Workflow</h3>
+    <div class="flow-step"><strong>1. Planning:</strong> Requirements, wireframes, database design</div>
+    <div class="flow-step"><strong>2. Backend:</strong> API development, server setup, database integration</div>
+    <div class="flow-step"><strong>3. Frontend:</strong> UI creation, API consumption, user interactions</div>
+    <div class="flow-step"><strong>4. Integration:</strong> Connect frontend with backend, testing</div>
+    <div class="flow-step"><strong>5. Deployment:</strong> Server deployment, monitoring, maintenance</div>
+
+    <h3>Live Demos (Basic → Advanced)</h3>
+
+    <div class="demo mb-3">
+      <h5>Demo 1 (Basic): Full Stack Layers Simulation</h5>
+      <button class="btn btn-primary btn-sm me-2" onclick="simulateRequest('frontend')">Frontend Request</button>
+      <button class="btn btn-success btn-sm me-2" onclick="simulateRequest('backend')">Backend Process</button>
+      <button class="btn btn-warning btn-sm me-2" onclick="simulateRequest('database')">Database Query</button>
+      <button class="btn btn-info btn-sm" onclick="simulateRequest('full')">Full Flow</button>
+      <div id="simulation-output" class="mt-2 p-2 bg-light border rounded" style="min-height:60px; display:none;">
+        <em>Click a button to see layer interaction...</em>
+      </div>
+      <small class="text-muted d-block mt-2">What it shows: How different layers communicate in a full stack application.</small>
+    </div>
+
+    <div class="demo mb-3">
+      <h5>Demo 2 (Intermediate): Mini CRUD Simulator</h5>
+      <div class="row">
+        <div class="col-md-6">
+          <h6>Create Data</h6>
+          <input type="text" id="crud-name" class="form-control mb-2" placeholder="Enter name">
+          <input type="email" id="crud-email" class="form-control mb-2" placeholder="Enter email">
+          <button class="btn btn-primary" onclick="createUser()">Add User</button>
+        </div>
+        <div class="col-md-6">
+          <h6>Stored Data</h6>
+          <div id="user-list" class="border p-2 rounded" style="min-height:100px;">
+            <em>No users added yet...</em>
+          </div>
+        </div>
+      </div>
+      <small class="text-muted d-block mt-2">How it works: Simulates Create, Read operations of a full stack app (normally stored in database).</small>
+    </div>
+
+    <div class="demo">
+      <h5>Demo 3 (Advanced): Stack Technology Matcher</h5>
+      <p>Select your preferences to see recommended stack:</p>
+      <div class="row">
+        <div class="col-md-4">
+          <label>Frontend Framework:</label>
+          <select id="frontend-choice" class="form-select">
+            <option value="react">React</option>
+            <option value="angular">Angular</option>
+            <option value="vue">Vue.js</option>
+            <option value="vanilla">Vanilla JS</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label>Backend Language:</label>
+          <select id="backend-choice" class="form-select">
+            <option value="nodejs">Node.js</option>
+            <option value="python">Python</option>
+            <option value="php">PHP</option>
+            <option value="java">Java</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label>Database Type:</label>
+          <select id="database-choice" class="form-select">
+            <option value="mongodb">MongoDB</option>
+            <option value="mysql">MySQL</option>
+            <option value="postgresql">PostgreSQL</option>
+            <option value="firebase">Firebase</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn btn-primary mt-3" onclick="generateStack()">Generate My Stack</button>
+      <div id="stack-result" class="mt-3 p-3 bg-success text-white rounded" style="display:none;"></div>
+      <small class="text-muted d-block mt-2">What it shows: How different technologies combine to form complete stacks.</small>
+    </div>
+
+    <h3 class="mt-4">Why Full Stack?</h3>
+    <ul>
+      <li><strong>Complete Understanding:</strong> See how all parts of web apps work together</li>
+      <li><strong>Faster Development:</strong> No dependency on multiple specialized developers</li>
+      <li><strong>Better Communication:</strong> Bridge between frontend and backend teams</li>
+      <li><strong>Career Flexibility:</strong> Broader job opportunities and project involvement</li>
+    </ul>
+
+    <h3>Conclusion</h3>
+    <p>Full Stack Development combines <em>frontend user experience</em>, <em>backend business logic</em>, and <em>database management</em> into comprehensive web solutions. The demos illustrated layer communication, CRUD operations, and technology stack selection.</p>
+
+    <div class="text-center pb-4">
+      <a class="btn-home" href="index.html">← Back to Home</a>
+    </div>
+  </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <h4>Full Stack Development </h4>
+            <p> Sujita Ranabhat | 2025</p>
+            
+        </div>
+    </div>
+
+<script>
+  // Demo 1: Layer simulation
+  function simulateRequest(layer) {
+    const output = document.getElementById('simulation-output');
+    output.style.display = 'block';
+    
+    const messages = {
+      frontend: '🎨 <strong>Frontend:</strong> User clicks button → Form validation → AJAX request prepared → Loading state shown',
+      backend: '⚙️ <strong>Backend:</strong> Request received → Authentication checked → Business logic processed → Response formatted',
+      database: '🗄️ <strong>Database:</strong> Query executed → Data retrieved → Results formatted → Sent back to backend',
+      full: '🔄 <strong>Full Flow:</strong> User interaction → Frontend validation → Backend processing → Database query → Response → UI update'
+    };
+    
+    if (layer === 'full') {
+      let step = 0;
+      const steps = [
+        '🎨 Frontend: User interaction detected...',
+        '📡 Frontend: Sending request to backend...',
+        '⚙️ Backend: Processing request...',
+        '🗄️ Database: Executing query...',
+        '📊 Database: Returning results...',
+        '⚙️ Backend: Formatting response...',
+        '🎨 Frontend: Updating interface...',
+        '✅ Complete!'
+      ];
+      
+      function showStep() {
+        if (step < steps.length) {
+          output.innerHTML = steps.slice(0, step + 1).join('<br>');
+          step++;
+          setTimeout(showStep, 600);
+        }
+      }
+      showStep();
+    } else {
+      output.innerHTML = messages[layer];
+    }
+  }
+
+  // Demo 2: CRUD simulator
+  let users = [];
+  let userId = 1;
+
+  function createUser() {
+    const name = document.getElementById('crud-name').value.trim();
+    const email = document.getElementById('crud-email').value.trim();
+    
+    if (!name || !email) {
+      alert('Please fill all fields');
+      return;
+    }
+    
+    const user = { id: userId++, name, email };
+    users.push(user);
+    
+    // Clear form
+    document.getElementById('crud-name').value = '';
+    document.getElementById('crud-email').value = '';
+    
+    // Update display
+    displayUsers();
+  }
+
+  function displayUsers() {
+    const userList = document.getElementById('user-list');
+    if (users.length === 0) {
+      userList.innerHTML = '<em>No users added yet...</em>';
+      return;
+    }
+    
+    let html = '';
+    users.forEach(user => {
+      html += `<div class="border-bottom pb-2 mb-2">
+        <strong>${user.name}</strong><br>
+        <small class="text-muted">${user.email}</small>
+        <button class="btn btn-sm btn-outline-danger float-end" onclick="deleteUser(${user.id})">Delete</button>
+      </div>`;
+    });
+    userList.innerHTML = html;
+  }
+
+  function deleteUser(id) {
+    users = users.filter(user => user.id !== id);
+    displayUsers();
+  }
+
+  // Demo 3: Stack generator
+  function generateStack() {
+    const frontend = document.getElementById('frontend-choice').value;
+    const backend = document.getElementById('backend-choice').value;
+    const database = document.getElementById('database-choice').value;
+    
+    const stackNames = {
+      'react-nodejs-mongodb': 'MERN Stack',
+      'angular-nodejs-mongodb': 'MEAN Stack',
+      'react-python-postgresql': 'React + Django Stack',
+      'vue-nodejs-mysql': 'Vue + Node.js Stack'
+    };
+    
+    const stackKey = `${frontend}-${backend}-${database}`;
+    const stackName = stackNames[stackKey] || 'Custom Stack';
+    
+    const technologies = {
+      react: 'React.js',
+      angular: 'Angular',
+      vue: 'Vue.js',
+      vanilla: 'Vanilla JavaScript',
+      nodejs: 'Node.js + Express',
+      python: 'Python + Django/Flask',
+      php: 'PHP + Laravel',
+      java: 'Java + Spring',
+      mongodb: 'MongoDB',
+      mysql: 'MySQL',
+      postgresql: 'PostgreSQL',
+      firebase: 'Firebase'
+    };
+    
+    const result = document.getElementById('stack-result');
+    result.style.display = 'block';
+    result.innerHTML = `
+      <h5>🚀 Your Recommended Stack: ${stackName}</h5>
+      <ul class="mb-0">
+        <li><strong>Frontend:</strong> ${technologies[frontend]}</li>
+        <li><strong>Backend:</strong> ${technologies[backend]}</li>
+        <li><strong>Database:</strong> ${technologies[database]}</li>
+      </ul>
+      <small class="d-block mt-2">This combination provides a solid foundation for web applications!</small>
+    `;
+  }
+</script>
+</body>
+</html>

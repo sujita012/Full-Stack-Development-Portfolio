@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML — Structure of the Web</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body{
+      font-family:Arial, sans-serif;
+       background:linear-gradient(135deg,#667eea,#764ba2); 
+       color:#333
+      }
+
+    .wrap{
+      background:#fff; 
+      border-radius:15px;
+       box-shadow:0 10px 30px rgba(0,0,0,.1); 
+       margin:20px auto; 
+       overflow:hidden
+      }
+
+    .header{
+      background:linear-gradient(45deg,#2c3e50,#34495e);
+       color:#fff; 
+       text-align:center; 
+       padding:40px 20px
+      }
+
+    .content{
+      padding:28px 24px
+    }
+
+    .demo{
+      border:2px dashed #e67e22; 
+      background:#fffaf5;
+       padding:16px;
+        border-radius:12px
+      }
+
+    pre{
+      background:#0f172a; 
+      color:#e2e8f0; 
+      border-radius:10px;
+       padding:14px; 
+       overflow:auto
+      }
+
+    .btn-home{
+      background:linear-gradient(45deg,#e67e22,#ca6f1e); 
+      border:none; 
+      color:#fff; 
+      padding:10px 20px; 
+      border-radius:24px
+    }
+
+    .nav-mini a{
+       text-decoration:none; 
+       margin-right:12px;}
+
+    code{white-space:pre-wrap}
+    .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        
+
+  </style>
+</head>
+<body>
+<div class="container wrap">
+  <div class="header">
+    <div class="nav-mini mb-2">
+      <a href="index.html" class="text-white-50">Home</a> ·
+      <a href="fullstack.html" class="text-white-50">Full Stack</a> ·
+      <a href="html.html" class="text-white">HTML</a> ·
+      <a href="css.html" class="text-white-50">CSS</a> ·
+      <a href="bootstrap.html" class="text-white-50">Bootstrap</a> ·
+      <a href="javascript.html" class="text-white-50">JavaScript</a>
+    </div>
+    <h1>HTML — HyperText Markup Language</h1>
+
+  </div>
+
+  <div class="content">
+    <h3>Definition</h3>
+    <p><strong>HTML</strong> is the standard markup language for documents designed to be displayed in a web browser. It uses <em>elements</em> (tags) to structure headings, paragraphs, lists, forms, multimedia, and semantic regions.</p>
+
+    <h3>Types/Areas</h3>
+    <ul>
+      <li><strong>Structural tags</strong>: <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code></li>
+      <li><strong>Inline/Block content</strong>: <code>&lt;span&gt;</code>, <code>&lt;strong&gt;</code> vs <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;ul&gt;</code></li>
+      <li><strong>Forms</strong>: <code>&lt;form&gt;</code>, inputs, validation attributes</li>
+      <li><strong>Media</strong>: <code>&lt;img&gt;</code>, <code>&lt;video&gt;</code>, <code>&lt;audio&gt;</code></li>
+    </ul>
+
+    <h3>Document Structure</h3>
+    <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;...nav...&lt;/header&gt;
+    &lt;main&gt;...content...&lt;/main&gt;
+    &lt;footer&gt;...info...&lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+    </pre>
+
+    <h3>Importance</h3>
+    <ul>
+      <li>Provides semantic structure for accessibility and SEO.</li>
+      <li>Acts as the foundation that CSS and JS enhance.</li>
+      <li>Standardized across browsers for interoperability.</li>
+    </ul>
+
+    <h3>Real Example</h3>
+
+    <div class="demo mb-3">
+      <h5>Demo 1 (Basic): Semantic Layout</h5>
+      <header class="mb-2"><strong>Header</strong> / navigation area</header>
+      <main>
+        <article class="mb-2"><strong>Article</strong>: This is a self-contained piece of content.</article>
+        <aside class="mb-2"><strong>Aside</strong>: Related info or sidebar.</aside>
+      </main>
+      <footer><em>Footer</em>: contact &amp; copyright</footer>
+      <small class="text-muted d-block mt-2">What it shows: semantic tags improve meaning and structure.</small>
+    </div>
+
+    <div class="demo mb-3">
+      <h5>Demo 2 (Intermediate): Form → Table output (no page reload)</h5>
+      <form id="h-form" class="row g-2">
+        <div class="col-md-4"><input class="form-control" id="h-name" placeholder="Name" required></div>
+        <div class="col-md-4"><input type="email" class="form-control" id="h-email" placeholder="Email" required></div>
+        <div class="col-md-4"><button class="btn btn-primary w-100">Add</button></div>
+      </form>
+      <div class="table-responsive mt-2">
+        <table class="table table-bordered table-sm mb-0">
+          <thead class="table-dark"><tr><th>Name</th><th>Email</th></tr></thead>
+          <tbody id="h-body"></tbody>
+        </table>
+      </div>
+      <small class="text-muted d-block mt-2">How it works: HTML form captures inputs; JS appends rows into a semantic table.</small>
+    </div>
+
+    <div class="demo">
+      <h5>Demo 3 (Advanced): HTML5 elements</h5>
+      <details class="mb-2"><summary>Click to toggle details</summary><p class="mb-0">This uses the native <code>&lt;details&gt;</code> element.</p></details>
+      <label class="me-2">Progress:</label><progress value="70" max="100"></progress>
+      <div class="mt-2">
+        <video controls width="300">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+        </video>
+      </div>
+      <small class="text-muted d-block mt-2">What it shows: built-in interactivity (details/progress/media) without JS.</small>
+    </div>
+
+    <h3 class="mt-4">Conclusion</h3>
+    <p>HTML gives content its <em>meaning and structure</em>. The demos illustrated semantics, forms, and modern HTML5 features that work across devices and assistive tech.</p>
+
+    <div class="text-center pb-4">
+      <a class="btn-home" href="index.html">← Back to Home</a>
+    </div>
+  </div>
+   <!-- Footer -->
+        <div class="footer">
+            <h4>HTML</h4>
+            <p> Sujita Ranabhat | 2025 </p>
+            
+        </div>
+    </div>
+</div>
+
+<script>
+  document.getElementById('h-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('h-name').value.trim();
+    const email = document.getElementById('h-email').value.trim();
+    if(!name || !email) return;
+    const row = `<tr><td>${name}</td><td>${email}</td></tr>`;
+    document.getElementById('h-body').insertAdjacentHTML('beforeend', row);
+    this.reset();
+  });
+</script>
+</body>
+</html>

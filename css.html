@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSS — Styling the Web</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    body{
+      font-family:Arial,sans-serif;
+      background:linear-gradient(135deg,#667eea,#764ba2); 
+      color:#333
+    }
+
+    .shell{
+      background:#fff; 
+      border-radius:15px; 
+      box-shadow:0 10px 30px rgba(0,0,0,.1); 
+      margin:20px auto; 
+      overflow:hidden
+    }
+
+    .header{
+      background:linear-gradient(45deg,#2c3e50,#34495e); 
+      color:#fff; 
+      text-align:center; 
+      padding:40px 20px
+    }
+
+    .content{
+      padding:28px 24px
+    }
+
+    .demo{
+      border:2px dashed #0984e3;
+       background:#f7fbff;
+        padding:16px;
+         border-radius:12px
+        }
+
+    pre{
+      background:#0f172a; 
+      color:#e2e8f0; 
+      border-radius:10px;
+       padding:14px;
+        overflow:auto
+      }
+
+    .btn-home{
+      background:linear-gradient(45deg,#3498db,#2980b9); 
+      border:none;
+       color:#fff; 
+       padding:10px 20px; 
+       border-radius:24px
+      }
+
+    .nav-mini a{ 
+      text-decoration:none; 
+      margin-right:12px;
+    }
+
+    /* Demo 1: Styled box + hover */
+    .styled-box{
+      width:200px;
+      height:200px;
+      background:#74b9ff;
+      color:#fff;
+      display:flex;
+
+      align-items:center;
+      justify-content:center;
+      border-radius:14px;transition:.3s;margin:auto
+    }
+    
+
+    .styled-box:hover{
+      
+      transform:scale(1.08);
+      box-shadow:0 10px 25px rgba(0,0,0,.25);
+      background:#0984e3
+    }
+
+    /* Demo 2: Flex & Grid */
+    .flex-gallery{
+      display:flex;
+      gap:10px;flex-wrap:wrap
+    }
+
+    .flex-gallery div{
+      flex:1 1 140px;
+      height:100px;
+      background:#e3f2fd;
+      border-radius:10px
+    }
+
+    .grid{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px
+    }
+
+    .grid div{
+      height:80px;background:#e8f5e9;border-radius:10px
+    }
+
+    /* Demo 3: Animation */
+    @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.08)}100%{transform:scale(1)}}
+
+    .btn-pulse{
+      animation:pulse 2s infinite;
+     }
+     .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+  </style>
+</head>
+<body>
+<div class="container shell">
+  <div class="header">
+    <div class="nav-mini mb-2">
+      <a href="index.html" class="text-white-50">Home</a> ·
+      <a href="fullstack.html" class="text-white-50">Full Stack</a> ·
+      <a href="html.html" class="text-white-50">HTML</a> ·
+      <a href="css.html" class="text-white">CSS</a> ·
+      <a href="bootstrap.html" class="text-white-50">Bootstrap</a> ·
+      <a href="javascript.html" class="text-white-50">JavaScript</a>
+    </div>
+    <h1>CSS — Cascading Style Sheets</h1>
+    <p class="mb-0">Presentation, layout, and motion for the web.</p>
+  </div>
+
+  <div class="content">
+    <h3>Definition</h3>
+    <p><strong>CSS</strong> controls how HTML looks — colors, spacing, typography, layout, responsiveness, and animations.</p>
+
+    <h3>Types</h3>
+    <ul>
+      <li><strong>Inline</strong>: <code>&lt;h1 style="color:red"&gt;</code></li>
+      <li><strong>Internal</strong>: <code>&lt;style&gt; ... &lt;/style&gt;</code> in the page</li>
+      <li><strong>External</strong>: separate <code>.css</code> file linked with <code>&lt;link&gt;</code></li>
+    </ul>
+
+    <h3>Importance</h3>
+    <ul>
+      <li>Separates content from presentation for maintainability.</li>
+      <li>Enables responsive, accessible, and polished UI.</li>
+      <li>Allows advanced layouts (Flexbox, Grid) and motion (transitions, animations).</li>
+    </ul>
+
+    <h3>Live Demos (Basic → Advanced)</h3>
+
+    <div class="demo mb-3 text-center">
+      <h5>Demo 1 (Basic): Styled Box + Hover</h5>
+      <div class="styled-box">Hover me</div>
+      <small class="text-muted d-block mt-2">Shows selectors, properties, transitions, and hover state.</small>
+    </div>
+
+    <div class="demo mb-3">
+      <h5>Demo 2 (Intermediate): Flexbox & Grid Layouts</h5>
+      <p class="mb-1"><strong>Flexbox Gallery</strong></p>
+      <div class="flex-gallery mb-2">
+        <div></div><div></div><div></div><div></div><div></div>
+      </div>
+      <p class="mb-1"><strong>CSS Grid</strong></p>
+      <div class="grid">
+        <div></div><div></div><div></div><div></div><div></div><div></div>
+      </div>
+      <small class="text-muted d-block mt-2">Shows responsive distribution with <code>flex</code> and <code>grid</code>.</small>
+    </div>
+
+    <div class="demo">
+      <h5>Demo 3 (Advanced): Animation & Custom Properties</h5>
+      <button class="btn btn-primary btn-pulse">I pulse</button>
+      <small class="text-muted d-block mt-2">Shows keyframes animation and reusable classes.</small>
+    </div>
+
+    <h3 class="mt-4">Conclusion</h3>
+    <p>CSS turns bare markup into delightful interfaces. Mastering selectors, cascade, and modern layout systems is essential for professional UI.</p>
+
+    <div class="text-center pb-4">
+      <a class="btn-home" href="index.html">← Back to Home</a>
+      
+    </div>
+    
+  </div>
+   <!-- Footer -->
+        <div class="footer">
+            <h4>CSS</h4>
+            <p> Sujita Ranabhat | 2025 </p>
+            
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
